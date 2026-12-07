@@ -594,7 +594,7 @@ textarea:active {
   -webkit-text-fill-color: transparent;
   background-image:
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 24' fill='none'%3E%3Crect x='2' y='3' width='28' height='18' fill='%23fecaca' fill-opacity='0.2' stroke='%23fecaca' stroke-opacity='0.62' stroke-width='2.2'/%3E%3Cpath d='M2 4l14 10L30 4' stroke='%23fecaca' stroke-opacity='0.7' stroke-width='2.2' stroke-linecap='square' stroke-linejoin='miter'/%3E%3Cpath d='M2 20l9-8M30 20l-9-8' stroke='%23fecaca' stroke-opacity='0.3' stroke-width='1.5' stroke-linecap='square'/%3E%3C/svg%3E"),
-    linear-gradient(110deg, #7f1d1d 36%, #b50000 44%, #ef4444 50%, #b50000 56%, #7f1d1d 64%);
+    linear-gradient(110deg, #7f1d1d 36%, #b50000 44%, #ff6b6b 50%, #b50000 56%, #7f1d1d 64%);
   background-size:
     auto 84%,
     360% 100%;
