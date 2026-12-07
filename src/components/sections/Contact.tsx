@@ -5,6 +5,7 @@ import { useEffect, useMemo, useState } from 'react'
 
 import { CyberFrame } from '../ui/cyber-frame'
 
+import { email } from '@/constants/info'
 import { splitFull, splitWords } from '@/lib/motion'
 
 gsap.registerPlugin(Observer)
@@ -163,9 +164,53 @@ export function Contact() {
             project into a live service that holds, scales, and ships.
           </p>
         </div>
-        <h1 className="max-w-7xl text-start text-foreground max-sm:text-5xl sm:max-lg:text-6xl lg:m-10 lg:text-7xl xl:text-8xl outer-stroke-fill-2 max-lg:[filter:none]!">
-          Let’s Work Together
-        </h1>
+        <div className="lg:m-10">
+          <div
+            aria-hidden="true"
+            className="contact-cta-hint mb-2 inline-flex items-start gap-2 select-none sm:mb-3"
+          >
+            <span className="font-ticking text-xs font-semibold tracking-[0.22em] text-accent uppercase sm:text-sm">
+              Click Here
+            </span>
+            <svg
+              viewBox="0 0 40 28"
+              width={40}
+              height={28}
+              fill="none"
+              className="mt-1 shrink-0 text-accent"
+            >
+              <rect x="0.5" y="4.5" width="3" height="3" fill="currentColor" />
+              <path
+                d="M3.5 6H23L31 14V25"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="square"
+                strokeLinejoin="miter"
+              />
+              <path
+                d="M26 20L31 25L36 20"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="square"
+                strokeLinejoin="miter"
+              />
+            </svg>
+          </div>
+          <h1 className="max-w-7xl text-start text-foreground max-sm:text-5xl sm:max-lg:text-6xl lg:text-7xl xl:text-8xl">
+            <a
+              href={`mailto:${email}`}
+              aria-label={`Email ${email}`}
+              className="relative inline-block max-w-full cursor-pointer decoration-accent decoration-2 underline-offset-8 hover:underline focus-visible:underline"
+            >
+              <span className="contact-base-text outer-stroke-fill-2 block max-lg:[filter:none]!">
+                Let’s Work Together
+              </span>
+              <span aria-hidden="true" className="contact-ray-mask">
+                <span className="contact-ray-text">Let’s Work Together</span>
+              </span>
+            </a>
+          </h1>
+        </div>
       </div>
 
       {/*
